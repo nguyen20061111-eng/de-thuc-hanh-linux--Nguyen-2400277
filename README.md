@@ -16,4 +16,4 @@ python3 -m unittest discover -s tests
 
 Dữ liệu đầu vào:
 data/sinhvien.csv
-# de-thuc-hanh-linux--khai-2400628
+# de-thuc-hanh-linux--Nguyen-2400277
